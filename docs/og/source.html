@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Her Playground · 分享预览图源文件 Share image source</title>
+<!--
+  分享预览图的源文件。改完以后按 README 里的命令重新导出 og-image.png。
+  Source of the share preview image. After editing, export og-image.png again with the command in the README.
+  画布 1200 × 630。标题放在正中，这样被裁成方形时也完整。
+  Canvas 1200 × 630. The title sits in the centre so it survives a square crop.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&display=block">
+<style>
+  html, body { margin: 0; background: #FFF6EA; }
+  svg { display: block; width: 1200px; height: 630px; }
+  text { fill: #24153A; text-anchor: middle; }
+  .display { font-family: "Fraunces", "Songti SC", "STSong", serif; }
+  .title { font-weight: 700; letter-spacing: -.03em; }
+  .title-her { font-weight: 500; font-style: italic; fill: #F2553F; }
+  .tag-zh { font-weight: 700; }
+  .tag-en { font-weight: 500; fill: #5A4A6C; }
+  .art-zh { font-weight: 700; }
+  .art-en { font-weight: 500; font-style: italic; }
+</style>
+</head>
+<body>
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Her Playground，阿布扎比和迪拜的女性社群 A women's community in Abu Dhabi and Dubai">
+  <rect width="1200" height="630" fill="#FFF6EA"/>
+
+  <!-- 左边三块 Left three -->
+  <!-- 热爱 Passion -->
+  <g>
+    <circle cx="158" cy="150" r="108" fill="#F2553F"/>
+    <text class="display art-zh" x="158" y="160" font-size="52">热爱</text>
+    <text class="display art-en" x="158" y="193" font-size="19">Passion</text>
+  </g>
+  <!-- 温暖 Warmth -->
+  <g>
+    <path d="M52 478V394a100 100 0 0 1 200 0v84z" fill="#FF9D5C"/>
+    <text class="display art-zh" x="152" y="412" font-size="46">温暖</text>
+    <text class="display art-en" x="152" y="443" font-size="18">Warmth</text>
+  </g>
+  <!-- 无限可能 Infinite possibilities -->
+  <g transform="rotate(-4 386 555)">
+    <rect x="256" y="508" width="260" height="94" rx="47" fill="#9B7BFF"/>
+    <text class="display art-zh" x="386" y="556" font-size="35">无限可能</text>
+    <text class="display art-en" x="386" y="581" font-size="15">Infinite Possibilities</text>
+  </g>
+
+  <!-- 右边三块 Right three -->
+  <!-- 活力 Vitality -->
+  <g transform="rotate(-7 826 92)">
+    <rect x="706" y="36" width="240" height="112" rx="56" fill="#FFC233"/>
+    <text class="display art-zh" x="826" y="98" font-size="46">活力</text>
+    <text class="display art-en" x="826" y="126" font-size="18">Vitality</text>
+  </g>
+  <!-- 真诚 Sincerity -->
+  <g transform="rotate(5 1050 258)">
+    <rect x="960" y="168" width="180" height="180" rx="40" fill="#1E9E86"/>
+    <text class="display art-zh" x="1050" y="262" font-size="48">真诚</text>
+    <text class="display art-en" x="1050" y="294" font-size="18">Sincerity</text>
+  </g>
+  <!-- 自由 Freedom -->
+  <g transform="translate(628 -4)">
+    <path d="M385 430h65a20 20 0 0 1 20 20v45a85 85 0 0 1-85 85h-65a20 20 0 0 1-20-20v-45a85 85 0 0 1 85-85z" fill="#62A8F7"/>
+    <text class="display art-zh" x="385" y="510" font-size="44">自由</text>
+    <text class="display art-en" x="385" y="540" font-size="18">Freedom</text>
+  </g>
+
+  <!-- 点缀 Accents -->
+  <path d="M452 62c2.400 19 7 24 26 26-19 2.400-24 7-26 26-2.400-19-7-24-26-26 19-2.400 24-7 26-26z" fill="#24153A"/>
+  <circle cx="606" cy="92" r="11" fill="#F2553F"/>
+  <circle cx="318" cy="92" r="9" fill="#FFC233"/>
+  <circle cx="1128" cy="88" r="15" fill="none" stroke="#9B7BFF" stroke-width="7"/>
+  <path d="M632 566q12-15 24 0t24 0 24 0 24 0" fill="none" stroke="#24153A" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="826" cy="560" r="12" fill="#FFC233"/>
+  <path d="M930 372c1.500 11 4 13.500 15 15-11 1.500-13.500 4-15 15-1.500-11-4-13.500-15-15 11-1.500 13.500-4 15-15z" fill="#24153A"/>
+  <circle cx="304" cy="246" r="8" fill="#1E9E86"/>
+
+  <!-- 正中的标题 Title in the centre -->
+  <g>
+    <text class="display title title-her" x="600" y="252" font-size="114">Her</text>
+    <text class="display title" x="600" y="360" font-size="114">Playground</text>
+
+    <text class="display tag-zh" x="600" y="422" font-size="32">阿布扎比和迪拜的女性社群</text>
+    <text class="display tag-en" x="600" y="460" font-size="22">A women’s community in Abu Dhabi and Dubai</text>
+  </g>
+</svg>
+</body>
+</html>
