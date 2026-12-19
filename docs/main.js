@@ -29,8 +29,8 @@ const WEB3FORMS_URL = "https://api.web3forms.com/submit";
 
   const root = document.documentElement;
   const TITLES = {
-    zh: "Her Playground · 阿布扎比和迪拜的女性社群",
-    en: "Her Playground · A women's community in Abu Dhabi and Dubai",
+    zh: "Her Playground · 从阿布扎比和迪拜出发的全球女性社群",
+    en: "Her Playground · A global women's community starting in Abu Dhabi and Dubai",
   };
 
   /* ── 语言切换 ── */
